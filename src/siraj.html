@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advertisement</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e6f7ff;
+    min-height: 100vh;
+  }
+  .container {
+    width: 800px;
+    background-color: white;
+    border: 4px solid #28a745;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    color: black;
+    animation: fadeIn 1s ease-in-out;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  .header {
+    font-size: 26px;
+    color: #28a745;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+  .main-title {
+    font-size: 32px;
+    color: #007bff;
+    font-weight: bold;
+    margin: 15px 0;
+  }
+  .sub-title {
+    font-size: 24px;
+    color: #ff5733;
+    margin-bottom: 25px;
+    font-style: italic;
+  }
+  .offer {
+    display: flex;
+    justify-content: space-around;
+    font-size: 22px;
+    margin-bottom: 25px;
+  }
+  .offer div {
+    border: 3px dashed #ff3333;
+    background-color: #ffe6e6;
+    padding: 15px;
+    width: 220px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: transform 0.2s ease-in-out;
+  }
+  .offer div:hover {
+    transform: scale(1.1);
+  }
+  .items-list {
+    text-align: left;
+    margin: 0 auto;
+    font-size: 18px;
+    max-width: 700px;
+  }
+  .items-list ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  .items-list li {
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    background-color: #f9f9f9;
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  .items-list img {
+    width: 50px;
+    height: 50px;
+    margin-right: 12px;
+    border-radius: 5px;
+    border: 2px solid #ddd;
+  }
+  .note {
+    font-size: 18px;
+    color: #28a745;
+    margin-top: 30px;
+    background-color: #eafaea;
+    padding: 15px;
+    border-radius: 8px;
+    border: 2px solid #28a745;
+  }
+  .footer {
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #555;
+    background-color: #f1f1f1;
+    padding: 15px;
+    border-radius: 8px;
+    border-top: 4px solid #28a745;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    प्रेम इलेक्ट्रॉनिक्स एवं फर्नीचर्स, विरों
+  </div>
+  <div class="main-title">
+    शादी विवाह के लिए धमाका ऑफर
+  </div>
+  <div class="sub-title">
+    मात्र 51 हजार में देखें 1.5 लाख का सामान
+  </div>
+
+  <div class="offer">
+    <div>बंपर डील</div>
+    <div>जल्दी कीजिए</div>
+  </div>
+
+  <div class="items-list">
+    <ul>
+      <li><img src="https://via.placeholder.com/50" alt="LED TV"> 1. एलईडी टीवी</li>
+      <li><img src="https://via.placeholder.com/50" alt="Cooler"> 2. कूलर (2 साल की गारंटी के साथ)</li>
+      <li><img src="https://via.placeholder.com/50" alt="Bed"> 3. वीआईपी डबल तख्त वाला बेड</li>
+      <li><img src="https://via.placeholder.com/50" alt="Sofa"> 4. सोफा सेट (10 साल की गारंटी के साथ)</li>
+      <li><img src="https://via.placeholder.com/50" alt="Almirah"> 5. लकड़ी की अलमारी</li>
+      <li><img src="https://via.placeholder.com/50" alt="Chair"> 6. स्टील चैयर सेट</li>
+      <li><img src="https://via.placeholder.com/50" alt="Dining Set"> 7. प्लास्टिक का पूरा डाइनिंग सेट</li>
+      <li><img src="https://via.placeholder.com/50" alt="Fridge"> 8. फ्रिज (गारंटी के साथ)</li>
+      <li><img src="https://via.placeholder.com/50" alt="Cooker"> 9. कुकर</li>
+      <li><img src="https://via.placeholder.com/50" alt="Mixer"> 10. मिक्सर (5 लीटर)</li>
+      <li><img src="https://via.placeholder.com/50" alt="Fan"> 11. पंखा</li>
+      <li><img src="https://via.placeholder.com/50" alt="Mattress"> 12. गद्दा</li>
+      <li><img src="https://via.placeholder.com/50" alt="Bedsheet"> 13. चादर</li>
+      <li><img src="https://via.placeholder.com/50" alt="Pillow"> 14. तकिया</li>
+      <li><img src="https://via.placeholder.com/50" alt="Blanket"> 15. कम्बल</li>
+      <li><img src="https://via.placeholder.com/50" alt="Dining Table"> 16. डाइनिंग टेबल</li>
+    </ul>
+  </div>
+
+  <div class="note">
+    * पुरानी टी.वी., फ्रिज, बैटरी इन्वर्टर उचित दाम में बदलना जाता है।<br>
+    * घर पहुंच सेवा उपलब्ध है।
+  </div>
+
+  <div class="footer">
+    संपर्क: प्रेम इलेक्ट्रॉनिक्स एवं फर्नीचर्स विरों, धाम मंडी के सामने, घाघरा रोड, विरों<br>
+    फ़ोन: 6260273908, 9131222728
+  </div>
+</div>
+
+</body>
+</html>
